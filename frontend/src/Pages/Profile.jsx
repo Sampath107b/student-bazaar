@@ -29,7 +29,7 @@ const Profile = () => {
   useEffect(() => {
     if (!authToken) return navigate('/login');
 
-    fetch('http://localhost:5000/profile', {
+    fetch('https://student-bazaar.onrender.com/profile', {
       headers: { Authorization: authToken }
     })
       .then(async res => {

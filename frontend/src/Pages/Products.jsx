@@ -16,7 +16,7 @@ const Products = () => {
     setLoading(true);
     try {
       const res = await axios.get(
-        `http://localhost:5000/products${searchTerm ? `?name=${searchTerm}` : ''}`,
+        `https://student-bazaar.onrender.com/products${searchTerm ? `?name=${searchTerm}` : ''}`,
         {
           headers: { Authorization: authToken },
         }

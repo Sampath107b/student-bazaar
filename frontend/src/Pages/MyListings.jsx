@@ -22,7 +22,7 @@ const [pswd,setpswd]=useState("");
       return;
     }
 
-    axios.get("http://localhost:5000/mylistings", {
+    axios.get("https://student-bazaar.onrender.com/mylistings", {
       headers: { Authorization: authToken },
     })
       .then((res) => {
@@ -64,7 +64,7 @@ const handleDelete = async (productId) => {
 
     // ✅ Correctly pass password in the data field (in a config object)
     const res = await axios.delete(
-      `https://studentbazaar-backend.onrender.com/mylistings/deleteproduct/${productId}`,
+      `https://student-bazaar.onrender.com/mylistings/deleteproduct/${productId}`,
       {
         data: { password }, // ✅ send password in body
         headers: { Authorization: authToken },

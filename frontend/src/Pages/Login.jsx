@@ -34,7 +34,7 @@ const Login = () => {
     setLoading(true);
 
     try {
-      const response = await axios.post('http://localhost:5000/login', ud);
+      const response = await axios.post('https://student-bazaar.onrender.com/login', ud);
       const { token } = response.data;
       if (!token) throw new Error('Invalid response from server');
 

@@ -26,7 +26,7 @@ const ForgotPassword = () => {
 
     try {
       
-      const response = await axios.put('http://localhost:5000/updatepassword', {
+      const response = await axios.put('https://student-bazaar.onrender.com/updatepassword', {
         email,
         password: newPassword
       });

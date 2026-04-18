@@ -26,7 +26,7 @@ const PendingProducts = () => {
 
   const fetchPendingProducts = async () => {
     try {
-      const { data } = await axios.get("http://localhost:5000/productstobeapproved", {
+      const { data } = await axios.get("https://student-bazaar.onrender.com/productstobeapproved", {
         headers: { Authorization: token }
       });
       setProducts(data);
@@ -56,7 +56,7 @@ const PendingProducts = () => {
     try {
       setLoadingProductId(id);
       setActionType("approve");
-      await axios.put(`http://localhost:5000/approveproduct/${id}`, { email }, {
+      await axios.put(`https://student-bazaar.onrender.com/approveproduct/${id}`, { email }, {
         headers: { Authorization: token }
       });
 
@@ -95,7 +95,7 @@ const PendingProducts = () => {
     try {
       setLoadingProductId(id);
       setActionType("reject");
-      await axios.put(`http://localhost:5000/rejectproduct/${id}`, { email }, {
+      await axios.put(`https://student-bazaar.onrender.com/rejectproduct/${id}`, { email }, {
         headers: { Authorization: token }
       });
 

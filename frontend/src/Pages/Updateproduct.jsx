@@ -44,7 +44,7 @@ const UpdateProduct = () => {
       }
       try {
         const response = await axios.get(
-          `http://localhost:5000/mylistings/${productId}`,
+          `https://student-bazaar.onrender.com/mylistings/${productId}`,
           { headers: { Authorization: token } }
         );
         const productData = response.data;
@@ -98,7 +98,7 @@ const UpdateProduct = () => {
 
     try {
       await axios.put(
-        `https://studentbazaar-backend.onrender.com/mylistings/updateproduct/${productId}`,
+        `https://student-bazaar.onrender.com/mylistings/updateproduct/${productId}`,
         form,
         { headers: { Authorization: token } }
       );
